@@ -1,0 +1,5 @@
+schema: spec-driven
+id: pyxianyu-1-0-smoke-harness
+name: pyxianyu 1.x 端到端冒烟基线（Smoke Harness）
+status: proposed
+created: 2026-08-23
